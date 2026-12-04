@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">OJ Redeem Code</string>
+    <string name="coin_rate_badge">1 Coin = ₹1 Value</string>
+    <string name="security_disclosure">Skill-based gaming rewards only. No paid gambling. We never ask for or store UPI PINs, bank passwords, or OTPs.</string>
+    <string name="payout_processing_notice">Verified withdrawals are processed within 24–48 hours by authorized settlement providers or admin verification.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_play">Arena</string>
+    <string name="nav_redeem">Redeem</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_admin">Admin</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "OJ Redeem Code",
+  "description": "Gaming rewards platform where players earn coins from games, daily missions, and verified campaigns to redeem gift cards and payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
